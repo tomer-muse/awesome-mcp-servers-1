@@ -476,6 +476,7 @@ See [Helpful Tools & Utilities](#helpful-tools-&-utilities) section for tools to
 > Art and literature services.
 
 - <img src="https://openlibrary.org/static/images/openlibrary-logo-tighter.svg" height="14"/> [MCP Open Library](https://github.com/8enSmith/mcp-open-library) - A Model Context Protocol (MCP) server for the Internet Archive's Open Library API that enables AI assistants to search for book and author information.
+- <img src="https://pulse-live.xyz/favicon-32.png" height="14"/> [Pulse](https://github.com/pulse2-il/pulse-mcp) - Hosted MCP server for live events across Israel (theatre, cinema, concerts, conferences): hybrid Hebrew/English search, per-seller prices, availability, reviews, taste-profile recommendations, signed-webhook watches, and attributed ticket booking links. Remote endpoint: `https://mcp.pulse-live.xyz/mcp` (free self-serve API key).
 
 <br />
 
